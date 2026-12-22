@@ -571,7 +571,10 @@
         "sheet": "Resource Guide",
         "row": 28
       },
-      "denverCounty": true
+      "denverCounty": true,
+      "additionalCategories": [
+        "Showers, Laundry & Hygiene"
+      ]
     },
     {
       "name": "The Gathering Place",
@@ -5911,6 +5914,66 @@
       "source": {
         "website": "https://ccdenver.org/early-childhood-education/",
         "verifiedDate": "2026-11-24"
+      }
+    },
+    {
+      "streetAddress": "",
+      "city": "Denver",
+      "state": "CO",
+      "zipCode": "",
+      "phone": "303-335-6393",
+      "hours": "",
+      "notes": "",
+      "name": "Wellness Winnie – Mobile Outreach",
+      "category": "Harm Reduction",
+      "additionalCategories": [
+        "Behavioral & Mental Health Services"
+      ],
+      "website": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Public-Health-Environment/Community-Behavioral-Health/Behavioral-Health-Support/Behavioral-Health-Outreach/Wellness-Winnie",
+      "services": "Mobile outreach with naloxone distribution, used sharps disposal, peer support, and referrals.",
+      "intake": "Check the city’s schedule for the current stop and hours. Call the team with questions about behavioral health or substance use support.",
+      "eligibility": "People seeking mobile outreach support in Denver.",
+      "id": "resource-293",
+      "source": {
+        "website": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Public-Health-Environment/Community-Behavioral-Health/Behavioral-Health-Support/Behavioral-Health-Outreach/Wellness-Winnie"
+      }
+    },
+    {
+      "streetAddress": "",
+      "city": "Denver",
+      "state": "CO",
+      "zipCode": "",
+      "phone": "",
+      "hours": "",
+      "notes": "",
+      "name": "Hope Has No Borders",
+      "category": "Immigration Services",
+      "website": "https://hopehasnoborders.org/en",
+      "services": "Immigration paperwork and family support, including help with asylum and work permit forms, translation, and family preparedness. The organization also operates an emergency assistance fund.",
+      "intake": "Visit the programs page to find out how to request help and check current availability.",
+      "eligibility": "Eligibility varies by program. The asylum paperwork support program serves Spanish speakers.",
+      "id": "resource-294",
+      "source": {
+        "website": "https://hopehasnoborders.org/en"
+      }
+    },
+    {
+      "streetAddress": "",
+      "city": "Denver",
+      "state": "CO",
+      "zipCode": "",
+      "phone": "720-925-0149",
+      "hours": "",
+      "notes": "",
+      "name": "Denver HIV Resources (DDPHE)",
+      "category": "HIV Care and Support",
+      "website": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Public-Health-Environment/Community-Behavioral-Health/Denver-HIV-Resources",
+      "services": "Online directory of HIV care providers, financial assistance, and support groups in the Denver metro area.",
+      "intake": "Open Get Help on the city’s Denver HIV Resources page to find a provider. Contact the provider for intake and eligibility.",
+      "eligibility": "The program serves people living with HIV across Adams, Arapahoe, Broomfield, Denver, Douglas, and Jefferson counties.",
+      "id": "resource-295",
+      "source": {
+        "website": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Public-Health-Environment/Community-Behavioral-Health/Denver-HIV-Resources"
       }
     }
   ]
